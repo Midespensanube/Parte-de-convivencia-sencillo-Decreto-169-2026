@@ -1,0 +1,16 @@
+{
+  "name": "Parte de convivencia",
+  "short_name": "Parte",
+  "description": "Parte de convivencia sencillo (Decreto 169/2026, Canarias)",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e6eaee",
+  "theme_color": "#0a1a3f",
+  "icons": [
+    {"src": "icono-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icono-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

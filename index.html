@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Parte de convivencia</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0a1a3f">
+<link rel="icon" href="icono-192.png">
+<link rel="apple-touch-icon" href="icono-180.png">
+<meta name="apple-mobile-web-app-title" content="Parte">
 <!-- Versión simplificada a partir de la aplicación de Hadrianus Muratellensis. Licencia CC BY-NC-SA 4.0 -->
 <style>
 :root{--azul:#0a1a3f;--mesa:#e6eaee;--linea:#b9c4d0;--suave:#53647a;--tinta:#17263a;--leve:#f2c14e;--grave:#d9731a;--mg:#a3202b}
@@ -405,6 +410,8 @@ $('#abrir-cuadro').onclick=()=>$('#cuadro').showModal();$('#cerrar-cuadro').oncl
 $('#borrar').onclick=()=>{if(confirm('¿Borrar todos los datos del parte?'))location.reload()};
 $('#fecha').value=new Date().toLocaleDateString('sv-SE',{timeZone:'Atlantic/Canary'});
 pintaGrado();render();
+/* Uso sin conexión (solo en https): guarda los archivos de la aplicación, no los datos */
+if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>
 </body>
 </html>
